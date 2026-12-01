@@ -1,0 +1,9 @@
+{
+  "id": "sakura-view",
+  "name": "Sakura view",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Your notes as blossoms on a cherry branch.",
+  "author": "Elliot Chia",
+  "isDesktopOnly": false
+}
